@@ -1,0 +1,695 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>フランス郷土菓子探訪 | 歴史、地方菓子、分類を深く知る</title>
+    <meta name="description" content="フランスの郷土菓子に特化した情報サイト。歴史的背景、地方別の代表的な菓子、分類、そしてコラム記事を通じて、フランス菓子の奥深い世界を探訪します。カヌレ、マカロン、クイニーアマンなど。">
+    <meta name="keywords" content="フランス菓子, 郷土菓子, 歴史, 地方菓子, カヌレ, マカロン, クイニーアマン, パリ・ブレスト, フィナンシェ, マドレーヌ, ガレット・デ・ロワ, 焼き菓子, シュー生地, タルト, 生菓子, 砂糖菓子">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #A0522D; /* Sienna */
+            --secondary-color: #D2B48C; /* Tan */
+            --accent-color: #F4A460; /* SandyBrown */
+            --text-color: #333; /* Dark Gray */
+            --light-text-color: #f8f8f8; /* Off-white */
+            --background-color: #FDF5E6; /* OldLace */
+            --card-background: #FFFFFF; /* White */
+            --border-color: #E0E0E0; /* Light Gray */
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: var(--secondary-color);
+            padding: 0.8rem 0;
+            text-align: center;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            padding: 5px 10px;
+            transition: color 0.3s ease, background-color 0.3s ease;
+            border-radius: 5px;
+        }
+
+        nav ul li a:hover {
+            color: var(--light-text-color);
+            background-color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: var(--card-background);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+            margin: 10px auto 0;
+        }
+
+        h3 {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: var(--primary-color);
+            font-size: 1.6rem;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            margin-top: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .pastry-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 2rem;
+        }
+
+        .pastry-card {
+            background-color: var(--card-background);
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .pastry-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+        }
+
+        .pastry-card img {
+            width: 100%;
+            height: 200px;
+            object-fit: cover;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .pastry-card-content {
+            padding: 1.5rem;
+            flex-grow: 1;
+        }
+
+        .pastry-card-content h4 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            font-size: 1.4rem;
+            margin-top: 0;
+            margin-bottom: 0.8rem;
+        }
+
+        .pastry-card-content p {
+            font-size: 0.95rem;
+            color: #555;
+            margin-bottom: 0.5rem;
+        }
+
+        .pastry-card-content ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 1rem;
+        }
+
+        .pastry-card-content ul li {
+            background-color: var(--background-color);
+            border-left: 3px solid var(--accent-color);
+            padding: 8px 12px;
+            margin-bottom: 5px;
+            font-size: 0.9rem;
+        }
+
+        .pastry-card-content .read-more-btn {
+            display: block;
+            width: fit-content;
+            margin-top: 1rem;
+            padding: 8px 15px;
+            background-color: var(--accent-color);
+            color: var(--light-text-color);
+            text-decoration: none;
+            border-radius: 5px;
+            transition: background-color 0.3s ease;
+            font-size: 0.9rem;
+            text-align: center;
+        }
+
+        .read-more-btn:hover {
+            background-color: #E6954B; /* Darker SandyBrown */
+        }
+
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            overflow: auto;
+            background-color: rgba(0,0,0,0.6);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .modal-content {
+            background-color: var(--card-background);
+            margin: auto;
+            padding: 30px;
+            border-radius: 10px;
+            width: 80%;
+            max-width: 700px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+            position: relative;
+            max-height: 90vh;
+            overflow-y: auto;
+        }
+
+        .close-button {
+            color: #aaa;
+            float: right;
+            font-size: 28px;
+            font-weight: bold;
+            position: absolute;
+            top: 10px;
+            right: 20px;
+        }
+
+        .close-button:hover,
+        .close-button:focus {
+            color: #333;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .table-container {
+            overflow-x: auto;
+            margin-top: 2rem;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 1.5rem;
+            min-width: 600px;
+        }
+
+        th, td {
+            border: 1px solid var(--border-color);
+            padding: 12px 15px;
+            text-align: left;
+        }
+
+        th {
+            background-color: var(--secondary-color);
+            color: var(--primary-color);
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+
+        /* Chart Styles */
+        .chart-container {
+            margin-top: 2rem;
+            padding: 2rem;
+            background-color: var(--card-background);
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        .chart-container h3 {
+            text-align: center;
+            margin-bottom: 1.5rem;
+        }
+
+        .chart-wrapper {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+        }
+
+        .chart-item {
+            flex: 1 1 calc(50% - 20px);
+            max-width: calc(50% - 20px);
+            min-width: 300px;
+            background-color: var(--background-color);
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: inset 0 1px 3px rgba(0,0,0,0.05);
+        }
+
+        @media (max-width: 768px) {
+            nav ul li {
+                margin: 5px 10px;
+            }
+            .pastry-grid {
+                grid-template-columns: 1fr;
+            }
+            .chart-item {
+                flex: 1 1 100%;
+                max-width: 100%;
+            }
+        }
+    </style>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.0.0"></script>
+</head>
+<body>
+    <header>
+        <h1>フランス郷土菓子探訪</h1>
+        <p>地方の歴史と文化が育んだ甘い宝物</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#history">歴史的背景</a></li>
+            <li><a href="#regions">地方別菓子</a></li>
+            <li><a href="#classification">分類</a></li>
+            <li><a href="#charts">データで見る</a></li>
+            <li><a href="column1.html">コラム1</a></li>
+            <li><a href="column2.html">コラム2</a></li>
+            <li><a href="column3.html">コラム3</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section id="history">
+            <h2>歴史的背景</h2>
+            <p>フランス菓子の発展には、主に以下の3つの要因が大きく関わっています。</p>
+
+            <h3>婚姻による文化流入</h3>
+            <p>16世紀、イタリア・メディチ家の**カトリーヌ・ド・メディシス**がフランス王アンリ2世に嫁いだ際、イタリアから菓子職人を同行させました。これにより、マカロンの原型、シュー生地、アイスクリーム、フォークの使用などがフランスに伝わりました。17世紀にはスペインから嫁いだアンヌ・ドートリッシュやマリー・テレーズにより、チョコレート（カカオ）の習慣がもたらされました。さらに18世紀には、オーストリアから嫁いだ**マリー・アントワネット**により、クグロフやクロワッサンの原型（キプフェル）が広まりました。</p>
+
+            <h3>宗教と修道院</h3>
+            <p>中世、修道院は豊富な資金と設備（オーブンなど）を持ち、自給自足の中で菓子作りが発展しました。例えば、ボルドーの**カヌレ**は、ワインの澱取りに使った卵白の余りの卵黄を活用するために誕生したと言われています。また、**マカロン**は各地の修道院（ナンシー、アミアンなど）で独自のレシピが守られてきました。</p>
+
+            <h3>偶然と失敗からの誕生</h3>
+            <p>**タルト・タタン**は、タタン姉妹がリンゴのタルトを作る際、生地を敷き忘れてリンゴだけを焼いてしまい、後から生地を被せて焼いたことで、その美味しさが偶然発見されました。また、**マドレーヌ**は18世紀、ロレーヌ地方のコメルシーで、菓子職人が不在の際に女中のマドレーヌが作ったお菓子が評判となり、その名が冠されたと伝えられています。</p>
+        </section>
+
+        <section id="regions">
+            <h2>地方別の代表的なフランス菓子</h2>
+            <div class="pastry-grid">
+                <div class="pastry-card">
+                    <img src="images/paris_brest.jpg" alt="パリ・ブレスト">
+                    <div class="pastry-card-content">
+                        <h4>パリ・ブレスト</h4>
+                        <p><strong>地方:</strong> イル＝ド＝フランス</p>
+                        <p>1910年、パリ〜ブレスト間の自転車レースを記念して考案された、車輪の形を模したシュー生地にプラリネクリームを挟んだ菓子。</p>
+                        <button class="read-more-btn" onclick="openModal('paris_brest')">詳細を見る</button>
+                    </div>
+                </div>
+                <div class="pastry-card">
+                    <img src="images/saint_honore.jpg" alt="サントノーレ">
+                    <div class="pastry-card-content">
+                        <h4>サントノーレ</h4>
+                        <p><strong>地方:</strong> イル＝ド＝フランス</p>
+                        <p>19世紀、パリのサントノーレ通りにあった菓子店で考案。パイ生地に小さなシューを並べ、シブーストクリームでデコレーション。</p>
+                        <button class="read-more-btn" onclick="openModal('saint_honore')">詳細を見る</button>
+                    </div>
+                </div>
+                <div class="pastry-card">
+                    <img src="images/mille_feuille.jpg" alt="ミルフィーユ">
+                    <div class="pastry-card-content">
+                        <h4>ミルフィーユ</h4>
+                        <p><strong>地方:</strong> イル＝ド＝フランス</p>
+                        <p>「千の葉」を意味する、幾重にも重なるパイ生地とカスタードクリームが特徴の菓子。</p>
+                        <button class="read-more-btn" onclick="openModal('mille_feuille')">詳細を見る</button>
+                    </div>
+                </div>
+                <div class="pastry-card">
+                    <img src="images/financier.webp" alt="フィナンシェ">
+                    <div class="pastry-card-content">
+                        <h4>フィナンシェ</h4>
+                        <p><strong>地方:</strong> イル＝ド＝フランス</p>
+                        <p>パリの金融街で考案された、金の延べ棒の形をした焼き菓子。焦がしバターとアーモンドの風味が特徴。</p>
+                        <button class="read-more-btn" onclick="openModal('financier')">詳細を見る</button>
+                    </div>
+                </div>
+                <div class="pastry-card">
+                    <img src="images/kouign_amann.jpg" alt="クイニーアマン">
+                    <div class="pastry-card-content">
+                        <h4>クイニーアマン</h4>
+                        <p><strong>地方:</strong> ブルターニュ</p>
+                        <p>「バターのケーキ」を意味する、有塩バターと砂糖をたっぷり折り込んだ濃厚な菓子。</p>
+                        <button class="read-more-btn" onclick="openModal('kouign_amann')">詳細を見る</button>
+                    </div>
+                </div>
+                <div class="pastry-card">
+                    <img src="images/canele.jpg" alt="カヌレ">
+                    <div class="pastry-card-content">
+                        <h4>カヌレ</h4>
+                        <p><strong>地方:</strong> ボルドー</p>
+                        <p>溝のついた銅型で焼く、外はカリッと中はしっとりしたラム酒香る伝統菓子。</p>
+                        <button class="read-more-btn" onclick="openModal('canele')">詳細を見る</button>
+                    </div>
+                </div>
+                <div class="pastry-card">
+                    <img src="images/madeleine.jpg" alt="マドレーヌ">
+                    <div class="pastry-card-content">
+                        <h4>マドレーヌ</h4>
+                        <p><strong>地方:</strong> ロレーヌ</p>
+                        <p>ホタテ貝の形が特徴的な、バターと卵の風味豊かな焼き菓子。</p>
+                        <button class="read-more-btn" onclick="openModal('madeleine')">詳細を見る</button>
+                    </div>
+                </div>
+                <div class="pastry-card">
+                    <img src="images/galette_des_rois.jpg" alt="ガレット・デ・ロワ">
+                    <div class="pastry-card-content">
+                        <h4>ガレット・デ・ロワ</h4>
+                        <p><strong>地方:</strong> フランス全土 (特に北部)</p>
+                        <p>公現祭に食べられる伝統的なパイ菓子。中にフェーブが隠されている。</p>
+                        <button class="read-more-btn" onclick="openModal('galette_des_rois')">詳細を見る</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="classification">
+            <h2>フランス菓子の分類</h2>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>カテゴリー</th>
+                            <th>代表的な菓子</th>
+                            <th>特徴</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>焼き菓子 (Pâtisserie boulangère)</strong></td>
+                            <td>マドレーヌ、フィナンシェ、カヌレ</td>
+                            <td>保存性が高く、手軽に食べられる。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>シュー生地 (Pâte à choux)</strong></td>
+                            <td>エクレア、パリ・ブレスト、ルリジューズ</td>
+                            <td>軽く膨らんだ生地にクリームを詰める。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>タルト・パイ (Tartes et Pâtes)</strong></td>
+                            <td>ミルフィーユ、ガレット・デ・ロワ、タルト・タタン</td>
+                            <td>バターを折り込んだ層状の生地やタルト台。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>生菓子 (Entremets)</strong></td>
+                            <td>オペラ、モンブラン、シャルロット</td>
+                            <td>クリームやムースを多用した華やかなケーキ。</td>
+                        </tr>
+                        <tr>
+                            <td><strong>砂糖菓子 (Confiserie)</strong></td>
+                            <td>マカロン、ヌガー、キャラメル</td>
+                            <td>砂糖を主原料とした小さなお菓子。</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <section id="charts">
+            <h2>データで見るフランス菓子</h2>
+            <div class="chart-wrapper">
+                <div class="chart-item">
+                    <h3>カテゴリー別菓子数</h3>
+                    <canvas id="categoryChart"></canvas>
+                </div>
+                <div class="chart-item">
+                    <h3>主要菓子の誕生時期</h3>
+                    <canvas id="timelineChart"></canvas>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 フランス郷土菓子探訪. All rights reserved.</p>
+        <p>
+            <a href="privacy.html">プライバシーポリシー</a>
+            <a href="contact.html">お問い合わせ</a>
+        </p>
+    </footer>
+
+    <!-- Modals for Pastry Details -->
+    <div id="paris_brest_modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('paris_brest')">&times;</span>
+            <h3>パリ・ブレスト</h3>
+            <p>1910年、パリ〜ブレスト間の自転車レースを記念して考案されました。車輪の形を模したリング状のシュー生地に、プラリネクリームがたっぷりと挟まれています。香ばしいアーモンドの風味とクリームのコクが特徴です。</p>
+        </div>
+    </div>
+
+    <div id="saint_honore_modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('saint_honore')">&times;</span>
+            <h3>サントノーレ</h3>
+            <p>19世紀にパリのサントノーレ通りにあった菓子店で考案されたと言われています。パイ生地を土台に、キャラメリゼした小さなシューを飾り、シブーストクリームでデコレーションされた華やかなケーキです。</p>
+        </div>
+    </div>
+
+    <div id="mille_feuille_modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('mille_feuille')">&times;</span>
+            <h3>ミルフィーユ</h3>
+            <p>「千の葉」を意味する名の通り、幾重にも薄く重ねられたパイ生地とカスタードクリームが特徴のフランス菓子です。サクサクとした食感と濃厚なクリームの組み合わせが絶妙です。</p>
+        </div>
+    </div>
+
+    <div id="financier_modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('financier')">&times;</span>
+            <h3>フィナンシェ</h3>
+            <p>19世紀後半にパリ証券取引所近くの菓子職人が考案したとされ、金の延べ棒の形をしています。焦がしバターとアーモンドプードルをたっぷり使用した、しっとりとした食感が特徴の焼き菓子です。</p>
+        </div>
+    </div>
+
+    <div id="kouign_amann_modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('kouign_amann')">&times;</span>
+            <h3>クイニーアマン</h3>
+            <p>ブルターニュ地方の伝統菓子で、「バターのケーキ」を意味します。パン生地にバターと砂糖を何層にも折り込み、焼き上げることで外はカリカリ、中はしっとりとした独特の食感が生まれます。</p>
+        </div>
+    </div>
+
+    <div id="canele_modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('canele')">&times;</span>
+            <h3>カヌレ</h3>
+            <p>ボルドー地方発祥の伝統菓子。溝のついた専用の銅型で焼き上げられ、外側はカリッと香ばしく、内側はもっちりとした食感です。ラム酒とバニラの香りが特徴的で、ワインの澱取りに使った卵黄の再利用から生まれたと言われています。</p>
+        </div>
+    </div>
+
+    <div id="madeleine_modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('madeleine')">&times;</span>
+            <h3>マドレーヌ</h3>
+            <p>ロレーヌ地方コメルシー発祥とされる、ホタテ貝の形が特徴的な焼き菓子です。バターと卵の豊かな風味が特徴で、18世紀に菓子職人不在の際に女中マドレーヌが作ったことが始まりと伝えられています。</p>
+        </div>
+    </div>
+
+    <div id="galette_des_rois_modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal('galette_des_rois')">&times;</span>
+            <h3>ガレット・デ・ロワ</h3>
+            <p>キリスト教の公現祭（エピファニー）に食べられる伝統的なパイ菓子で、「王様のガレット」を意味します。中に「フェーブ」と呼ばれる陶器製の小さな人形が隠されており、これを見つけた人はその日の王様（女王様）となり、1年間幸運が訪れると言われています。</p>
+        </div>
+    </div>
+
+    <script>
+        // Modals functionality
+        function openModal(id) {
+            document.getElementById(id + '_modal').style.display = 'flex';
+        }
+
+        function closeModal(id) {
+            document.getElementById(id + '_modal').style.display = 'none';
+        }
+
+        window.onclick = function(event) {
+            if (event.target.classList.contains('modal')) {
+                event.target.style.display = 'none';
+            }
+        }
+
+        // Chart.js data and configuration
+        document.addEventListener('DOMContentLoaded', function() {
+            // Category Chart
+            const categoryCtx = document.getElementById('categoryChart').getContext('2d');
+            new Chart(categoryCtx, {
+                type: 'doughnut',
+                data: {
+                    labels: ['焼き菓子', 'シュー生地', 'タルト・パイ', '生菓子', '砂糖菓子'],
+                    datasets: [{
+                        data: [3, 3, 3, 3, 1], // Example data based on the provided classification
+                        backgroundColor: [
+                            '#A0522D',
+                            '#D2B48C',
+                            '#F4A460',
+                            '#8B4513',
+                            '#CD853F'
+                        ],
+                        hoverOffset: 4
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    plugins: {
+                        legend: {
+                            position: 'top',
+                        },
+                        title: {
+                            display: false,
+                            text: 'カテゴリー別菓子数'
+                        },
+                        datalabels: {
+                            color: '#fff',
+                            formatter: (value, ctx) => {
+                                let sum = 0;
+                                let dataArr = ctx.chart.data.datasets[0].data;
+                                dataArr.map(data => {
+                                    sum += data;
+                                });
+                                let percentage = (value * 100 / sum).toFixed(0) + '%';
+                                return percentage;
+                            }
+                        }
+                    }
+                },
+                plugins: [ChartDataLabels]
+            });
+
+            // Timeline Chart (example data)
+            const timelineCtx = document.getElementById('timelineChart').getContext('2d');
+            new Chart(timelineCtx, {
+                type: 'bar',
+                data: {
+                    labels: ['16世紀', '17世紀', '18世紀', '19世紀', '20世紀'],
+                    datasets: [{
+                        label: '誕生した菓子の数',
+                        data: [1, 1, 2, 3, 2], // Example data: Macaron (16C), Chocolate (17C), Madeleine/Kouglof (18C), Paris-Brest/Saint-Honore/Mille-feuille (19C), Opera/Financier (20C)
+                        backgroundColor: var(--primary-color),
+                        borderColor: var(--primary-color),
+                        borderWidth: 1
+                    }]
+                },
+                options: {
+                    responsive: true,
+                    scales: {
+                        y: {
+                            beginAtZero: true,
+                            title: {
+                                display: true,
+                                text: '菓子の数'
+                            }
+                        },
+                        x: {
+                            title: {
+                                display: true,
+                                text: '時代'
+                            }
+                        }
+                    },
+                    plugins: {
+                        legend: {
+                            display: false
+                        },
+                        title: {
+                            display: false,
+                            text: '主要菓子の誕生時期'
+                        },
+                        datalabels: {
+                            anchor: 'end',
+                            align: 'top',
+                            color: var(--text-color),
+                            formatter: (value) => value > 0 ? value : ''
+                        }
+                    }
+                },
+                plugins: [ChartDataLabels]
+            });
+        });
+    </script>
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>お問い合わせ - フランス郷土菓子探訪</title>
+    <meta name="description" content="フランス郷土菓子探訪サイトへのお問い合わせはこちらから。ご意見、ご感想、ご質問などお気軽にお寄せください。">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-color: #A0522D; /* Sienna */
+            --secondary-color: #D2B48C; /* Tan */
+            --accent-color: #F4A460; /* SandyBrown */
+            --text-color: #333; /* Dark Gray */
+            --light-text-color: #f8f8f8; /* Off-white */
+            --background-color: #FDF5E6; /* OldLace */
+            --card-background: #FFFFFF; /* White */
+            --border-color: #E0E0E0; /* Light Gray */
+        }
+
+        body {
+            font-family: 'Noto Sans JP', sans-serif;
+            line-height: 1.6;
+            color: var(--text-color);
+            margin: 0;
+            padding: 0;
+            background-color: var(--background-color);
+            scroll-behavior: smooth;
+        }
+
+        header {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            padding: 1.5rem 0;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.2);
+        }
+
+        header h1 {
+            margin: 0;
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            letter-spacing: 2px;
+        }
+
+        nav {
+            background-color: var(--secondary-color);
+            padding: 0.8rem 0;
+            text-align: center;
+            box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+        }
+
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        nav ul li {
+            margin: 0 15px;
+        }
+
+        nav ul li a {
+            color: var(--primary-color);
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.1rem;
+            padding: 5px 10px;
+            transition: color 0.3s ease, background-color 0.3s ease;
+            border-radius: 5px;
+        }
+
+        nav ul li a:hover {
+            color: var(--light-text-color);
+            background-color: var(--primary-color);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 20px;
+        }
+
+        section {
+            background-color: var(--card-background);
+            padding: 2.5rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            font-family: 'Playfair Display', serif;
+            color: var(--primary-color);
+            font-size: 2.2rem;
+            margin-top: 0;
+            margin-bottom: 1.5rem;
+            text-align: center;
+            position: relative;
+        }
+
+        h2::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background-color: var(--accent-color);
+            margin: 10px auto 0;
+        }
+
+        h3 {
+            font-family: 'Noto Sans JP', sans-serif;
+            color: var(--primary-color);
+            font-size: 1.6rem;
+            border-bottom: 2px solid var(--secondary-color);
+            padding-bottom: 0.5rem;
+            margin-top: 2rem;
+            margin-bottom: 1.5rem;
+        }
+
+        p {
+            margin-bottom: 1rem;
+        }
+
+        .contact-form-container {
+            max-width: 600px;
+            margin: 0 auto;
+            padding: 20px;
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            background-color: var(--background-color);
+        }
+
+        .contact-form-container p {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .contact-form-container iframe {
+            width: 100%;
+            height: 500px;
+            border: none;
+        }
+
+        footer {
+            background-color: var(--primary-color);
+            color: var(--light-text-color);
+            text-align: center;
+            padding: 1.5rem 0;
+            margin-top: 3rem;
+            font-size: 0.9rem;
+        }
+
+        footer a {
+            color: var(--light-text-color);
+            text-decoration: none;
+            margin: 0 10px;
+        }
+
+        footer a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>フランス郷土菓子探訪</h1>
+        <p>地方の歴史と文化が育んだ甘い宝物</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="index.html">ホーム</a></li>
+            <li><a href="column1.html">コラム1</a></li>
+            <li><a href="column2.html">コラム2</a></li>
+            <li><a href="column3.html">コラム3</a></li>
+        </ul>
+    </nav>
+
+    <div class="container">
+        <section>
+            <h2>お問い合わせ</h2>
+            <div class="contact-form-container">
+                <p>当サイトへのお問い合わせは、以下のフォームよりお気軽にお寄せください。ご意見、ご感想、ご質問などお待ちしております。</p>
+                <!-- Googleフォームの埋め込みコードをここに挿入してください -->
+                <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdf_example_form_id/viewform?embedded=true" frameborder="0" marginheight="0" marginwidth="0">読み込み中…</iframe>
+                <p>※上記はサンプルフォームです。実際にご利用の際は、ご自身のGoogleフォームの埋め込みコードに置き換えてください。</p>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2026 フランス郷土菓子探訪. All rights reserved.</p>
+        <p>
+            <a href="privacy.html">プライバシーポリシー</a>
+            <a href="contact.html">お問い合わせ</a>
+        </p>
+    </footer>
+</body>
+</html>
